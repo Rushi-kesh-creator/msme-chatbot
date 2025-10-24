@@ -4,7 +4,7 @@ import os
 
 # NOTE: While using a string variable is better than a NameError,
 # it is still highly recommended to load this from a secure environment variable (.env file).
-GOOGLE_API_KEY = "AIzaSyC_gQ5nWfJtLQT0VJP3I797NKWAS5yQdfg"
+GOOGLE_API_KEY = os.environ.get("GOOGLE_API_KEY")
 
 # FIX 1: Pass the API key using the keyword argument 'api_key=...'.
 # The 'TypeError: Client.__init__() takes 1 positional argument but 2 were given' 
